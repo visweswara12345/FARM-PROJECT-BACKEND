@@ -1,0 +1,30 @@
+python3 -m venv venv
+venv\Scripts\activate
+pip install fastapi uvicorn sqlmodel
+uvicorn main:app --reload
+pip install passlib[bcrypt]
+pip install passlib==1.7.4 bcrypt==4.0.1
+uvicorn app.main:app --reload
+JWT
+*****************
+pip install python-jose[cryptography]
+python-jose is used for creating and decoding
+JWT tokens
+1)requirements.txt
+pip freeze> requirements.txt
+pip install -r requirements.txt
+ steps ti connect postgre
+ ***********
+ 1)deactivate virtual environment
+ 2)python --version
+ 3)python -m pip install psycopg2-binary
+ 4)python -m pip --version
+5)venv\Scripts\activate
+
+
+
+
+
+
+
+
